@@ -1,0 +1,11 @@
+# JMeter 原始结果（体积大）
+*.jtl
+report*/
+jmeter结果/
+# 备份与临时
+_旧文件/
+~$*
+*.tmp
+# 系统文件
+Thumbs.db
+.DS_Store
